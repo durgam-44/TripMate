@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0F172A, #1E3A8A);
+    height: 100vh;
+}
+
+/* MAIN LAYOUT */
+.container {
+    display: flex;
+    height: 100vh;
+    padding: 30px;
+    gap: 20px;
+}
+
+/* GLASS EFFECT */
+.glass {
+    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+/* LEFT PANEL */
+.left-panel {
+    flex: 1;
+    padding: 30px;
+    color: white;
+}
+
+.left-panel h1 {
+    font-size: 28px;
+}
+
+.left-panel ul {
+    margin-top: 20px;
+    line-height: 1.8;
+}
+
+.left-panel img {
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    flex: 1;
+    padding: 40px;
+    background: rgba(255,255,255,0.9);
+}
+
+.right-panel h2 {
+    margin-bottom: 5px;
+}
+
+.sub {
+    color: #6B7280;
+    margin-bottom: 20px;
+}
+
+/* FORM */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* BUTTONS */
+.btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.primary {
+    background: linear-gradient(135deg, #2563EB, #1D4ED8);
+    color: white;
+}
+
+.secondary {
+    background: #E5E7EB;
+}
+
+.dark {
+    background: #0F172A;
+    color: white;
+}
+
+/* HOVER EFFECT */
+.btn:hover {
+    transform: translateY(-2px);
+    transition: 0.2s;
+}

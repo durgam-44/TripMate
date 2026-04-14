@@ -1,0 +1,186 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="app itinerary-page">
+
+    <!-- SIDEBAR -->
+    <div id="sidebar" class="sidebar">
+        <h2>🌍 TripMate</h2>
+        <p class="user">Signed in as: Guest</p>
+
+        <a href="/overview">🏠 Overview</a>
+        <a href="/attractions">📍 Top Attractions</a>
+        <a href="/itinerary" class="active">🗓 Itineraries</a>
+        <a href="/transport">🚆 Transport</a>
+        <a href="/accommodation">🏨 Accommodation</a>
+        <a href="/nearby">✨ Nearby Trips</a>
+
+        <a href="/login" class="logout">⏏ Logout</a>
+    </div>
+
+    <!-- OVERLAY -->
+    <div id="overlay" class="overlay" onclick="toggleSidebar()"></div>
+
+    <!-- MAIN -->
+    <div id="main" class="main">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+            <button onclick="toggleSidebar()">☰</button>
+            <h3>Itineraries (Guest)</h3>
+        </div>
+
+        <!-- HERO -->
+        <div class="hero glass">
+            <h1>Plan Your Trip</h1>
+            <p>Customize your journey smartly.</p>
+        </div>
+
+        <!-- MAIN GRID -->
+        <div class="itinerary-container">
+
+            <!-- LEFT: FORM -->
+            <div class="glass form-card">
+
+                <h3 class="section-title">Trip Configuration</h3>
+
+                <form method="POST" action="/itinerary">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label>People</label>
+                            <input type="number" name="people" value="1" min="1">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Days</label>
+                            <input type="number" name="days" value="2" min="1">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Rooms</label>
+                            <select name="rooms">
+                                <option value="0">Day Trip</option>
+                                <option value="1">1 Room</option>
+                                <option value="2">2 Rooms</option>
+                                <option value="3">3 Rooms</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Travel Style</label>
+                            <select name="style">
+                                <option value="budget">Budget</option>
+                                <option value="comfortable" selected>Comfortable</option>
+                                <option value="luxury">Luxury</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Transport</label>
+                            <select name="transport">
+                                <option value="bus">Bus</option>
+                                <option value="train">Train</option>
+                                <option value="flight">Flight</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Starting District</label>
+                            <input type="text" name="start" placeholder="Dhaka" required>
+                        </div>
+
+                        <div class="form-group full">
+                            <label>Destination</label>
+                            <input type="text" name="destination" placeholder="Cox's Bazar" required>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="btn primary full">
+                        Generate Smart Itinerary
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- RIGHT: SUMMARY -->
+            <div class="glass result-card">
+
+                <h3 class="section-title">Trip Summary</h3>
+
+                {% if result %}
+
+                    {% if result.error %}
+                        <p class="error">⚠ {{ result.error }}</p>
+
+                    {% else %}
+
+                        <div class="summary-box">
+                            <h2>{{ result.grand_total }} BDT</h2>
+                            <p>Total Estimated Cost</p>
+                        </div>
+
+                        <div class="mini-grid">
+
+                            <div>
+                                <span>Distance</span>
+                                <h4>{{ result.distance_km }} km</h4>
+                            </div>
+
+                            <div>
+                                <span>Transport</span>
+                                <h4>{{ result.transport.mode }}</h4>
+                            </div>
+
+                            <div>
+                                <span>Stay</span>
+                                <h4>{{ result.accommodation.total }} BDT</h4>
+                            </div>
+
+                            <div>
+                                <span>Food</span>
+                                <h4>{{ result.food.total }} BDT</h4>
+                            </div>
+
+                        </div>
+
+                    {% endif %}
+
+                {% else %}
+                    <p class="muted">No plan yet. Fill form to generate.</p>
+                {% endif %}
+
+            </div>
+
+        </div>
+
+        <!-- ACTIONS -->
+        <div class="itinerary-container">
+
+            <div class="glass result-box">
+                {% if result %}
+                    <h3>Details</h3>
+                    <p><strong>Local Transport:</strong> {{ result.local_transport }} BDT</p>
+                {% else %}
+                    <p class="muted">Your itinerary will appear here.</p>
+                {% endif %}
+            </div>
+
+            <div class="glass side-card">
+                <h3>Quick Actions</h3>
+
+                <button class="btn blue full">Export PDF</button>
+                <button class="btn blue full">Show on Map</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,38 @@
+/#Windows (with venv) -
+
+@echo off
+echo Setting up TripMate project...
+echo.
+
+python -m venv .venv
+call .venv\Scripts\activate
+
+python -m pip install --upgrade pip
+python -m pip install flask flask-login werkzeug markdown
+
+echo.
+echo Setup complete!
+echo Run using:
+echo .venv\Scripts\activate
+echo python app.py
+pause
+
+/#Mac (with venv)
+
+#!/bin/bash
+
+echo "Setting up TripMate project..."
+echo ""
+
+python3 -m venv .venv
+source .venv/bin/activate
+
+python3 -m pip install --upgrade pip
+python3 -m pip install flask flask-login werkzeug markdown
+
+echo ""
+echo "Setup complete!"
+echo "Run using:"
+echo "source .venv/bin/activate"
+echo "python3 app.py"
+echo ""

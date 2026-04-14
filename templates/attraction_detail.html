@@ -1,0 +1,120 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <div id="sidebar" class="sidebar">
+        <h2>🌍 TripMate</h2>
+        <p class="user">Signed in as: Guest</p>
+
+        <a href="/overview">🏠 Overview</a>
+        <a href="/attractions" class="active">📍 Top Attractions</a>
+        <a href="/itinerary">🗓 Itineraries</a>
+        <a href="/transport">🚆 Transport</a>
+        <a href="/accommodation">🏨 Accommodation</a>
+        <a href="/nearby">✨ Nearby Trips</a>
+
+        <a href="/login" class="logout">⏏ Logout</a>
+    </div>
+
+    <!-- MAIN -->
+    <div id="main" class="main">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+            <button onclick="toggleSidebar()">☰</button>
+            <h3>{{ place.name }}</h3>
+        </div>
+
+        <!-- HERO -->
+        <div class="detail-hero glass">
+
+            <img src="{{ url_for('static', filename=place.image) }}" alt="">
+
+            <div class="info">
+                <h1>{{ place.name }}</h1>
+
+                <p class="location">📍 {{ place.location }}</p>
+
+                {% if place.rating %}
+                <p class="rating">⭐ {{ place.rating }} / 5</p>
+                {% endif %}
+
+                <div class="hero-actions">
+                    <a href="/attractions" class="btn primary">← Back</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="detail-layout">
+
+            <!-- LEFT CONTENT -->
+            <div class="detail-text glass">
+
+                <h2>About this place</h2>
+
+                <!-- SHORT DESCRIPTION -->
+                {% if place.desc %}
+                <p class="short-desc">{{ place.desc }}</p>
+                {% endif %}
+
+                <!-- FULL CONTENT FROM MARKDOWN -->
+                <div class="markdown-content">
+                    {{ content | safe }}
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDEBAR -->
+            <div class="detail-side">
+
+                <!-- SNAPSHOT -->
+                <div class="box glass">
+                    <h3>Trip Snapshot</h3>
+
+                    <p>⏱ Ideal duration: 
+                        {{ place.duration if place.duration else "2–3 days" }}
+                    </p>
+
+                    <p>🎯 Best for: 
+                        {{ place.best_for if place.best_for else "Tourists, Couples" }}
+                    </p>
+                </div>
+
+                <!-- BEST TIME -->
+                <div class="box glass">
+                    <h3>Best Time to Visit</h3>
+                    <p>
+                        {{ place.best_time if place.best_time else "October – March" }}
+                    </p>
+                </div>
+
+                <!-- HIGHLIGHTS -->
+                <div class="box glass highlight">
+                    <h3>Highlights</h3>
+
+                    <ul>
+                        {% if place.tags %}
+                            {% for tag in place.tags %}
+                                <li>{{ tag }}</li>
+                            {% endfor %}
+                        {% else %}
+                            <li>Beautiful landscapes</li>
+                            <li>Local culture</li>
+                            <li>Photography spots</li>
+                        {% endif %}
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

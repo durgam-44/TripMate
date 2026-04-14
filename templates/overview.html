@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <div id="sidebar" class="sidebar">
+        <h2>🌍 TripMate</h2>
+        <p class="user">Signed in as: Guest</p>
+
+        <a href="/overview" class="active">🏠 Overview</a>
+        <a href="/attractions">📍 Top Attractions</a>
+        <a href="/itinerary">🗓 Itineraries</a>
+        <a href="/transport">🚆 Transport</a>
+        <a href="/accommodation">🏨 Accommodation</a>
+        <a href="/nearby">✨ Nearby Trips</a>
+
+        <a href="/login" class="logout">⏏ Logout</a>
+    </div>
+    <div id="overlay" class="overlay" onclick="toggleSidebar()"></div>
+    <div id="overlay" class="overlay" onclick="toggleSidebar()"></div>
+    <!-- MAIN -->
+    <div id="main" class="main">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+            <button onclick="toggleSidebar()">☰</button>
+            <h3>Travel Guide (Guest)</h3>
+        </div>
+
+        <!-- HERO -->
+        <div class="hero glass">
+            <h1>Discover Bangladesh</h1>
+            <p>Curated destinations, itineraries, and travel insights.</p>
+        </div>
+
+        <!-- ACTION BUTTONS -->
+        <div class="actions">
+            <a href="/attractions" class="btn blue">Explore Top Attractions</a>
+            <a href="/itinerary" class="btn green">Plan your Itineraries</a>
+            <a href="/transport" class="btn orange">Travel Information</a>
+        </div>
+
+        <!-- GRID -->
+        <div class="grid">
+
+            <div class="card glass">
+                <h3>Choose a destination</h3>
+                <p>Browse beaches, hills, forests and cities.</p>
+            </div>
+
+            <div class="card glass">
+                <h3>Shape your days</h3>
+                <p>Create your perfect itinerary.</p>
+            </div>
+
+            <div class="card glass">
+                <h3>Travel logistics</h3>
+                <p>Check transport and timings.</p>
+            </div>
+
+            <div class="card glass">
+                <h3>Find Hidden gems</h3>
+                <p>Explore unique places.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+{% endblock %}

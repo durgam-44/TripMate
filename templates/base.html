@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<script src="/static/js/script.js"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMate</title>
+    <script src="/static/js/script.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/static/css/style.css">
+
+    <!-- Google Font (optional but looks better) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- MAIN APP WRAPPER -->
+<div class="app">
+
+    {% block content %}
+    {% endblock %}
+
+</div>
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    <div class="flash">
+        {% for msg in messages %}
+            <p>{{ msg }}</p>
+        {% endfor %}
+    </div>
+  {% endif %}
+{% endwith %}
+</body>
+</html>

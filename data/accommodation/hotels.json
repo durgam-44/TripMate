@@ -1,0 +1,222 @@
+[
+  {
+    "name": "Hotel Sea Breeze",
+    "location": "Cox's Bazar",
+    "price": 800,
+    "tier": "budget",
+    "rating": 3.8,
+    "type": "Hotel"
+  },
+  {
+    "name": "Ocean Paradise Hotel",
+    "location": "Cox's Bazar",
+    "price": 1800,
+    "tier": "comfortable",
+    "rating": 4.3,
+    "type": "Hotel"
+  },
+  {
+    "name": "Royal Tulip Sea Pearl",
+    "location": "Cox's Bazar",
+    "price": 6000,
+    "tier": "luxury",
+    "rating": 4.8,
+    "type": "Resort"
+  },
+
+  {
+    "name": "Hotel As Shams",
+    "location": "Dhaka",
+    "price": 700,
+    "tier": "budget",
+    "rating": 3.6,
+    "type": "Hotel"
+  },
+  {
+    "name": "Hotel 71",
+    "location": "Dhaka",
+    "price": 2200,
+    "tier": "comfortable",
+    "rating": 4.2,
+    "type": "Hotel"
+  },
+  {
+    "name": "Pan Pacific Sonargaon",
+    "location": "Dhaka",
+    "price": 7000,
+    "tier": "luxury",
+    "rating": 4.9,
+    "type": "Luxury Hotel"
+  },
+
+  {
+    "name": "Hotel Metro International",
+    "location": "Sylhet",
+    "price": 900,
+    "tier": "budget",
+    "rating": 3.7,
+    "type": "Hotel"
+  },
+  {
+    "name": "Hotel Noorjahan Grand",
+    "location": "Sylhet",
+    "price": 2000,
+    "tier": "comfortable",
+    "rating": 4.3,
+    "type": "Hotel"
+  },
+  {
+    "name": "Grand Sylhet Resort",
+    "location": "Sylhet",
+    "price": 5000,
+    "tier": "luxury",
+    "rating": 4.7,
+    "type": "Resort"
+  },
+  {
+    "name": "Sajek Resort Cottage",
+    "location": "Sajek Valley",
+    "price": 1200,
+    "tier": "budget",
+    "rating": 4.0,
+    "type": "Cottage"
+  },
+  {
+    "name": "Sajek Eco Valley Resort",
+    "location": "Sajek Valley",
+    "price": 2500,
+    "tier": "comfortable",
+    "rating": 4.4,
+    "type": "Resort"
+  },
+  {
+    "name": "Sajek Luxury Hill Resort",
+    "location": "Sajek Valley",
+    "price": 4500,
+    "tier": "luxury",
+    "rating": 4.8,
+    "type": "Resort"
+  },
+  {
+    "name": "Bandarban Inn",
+    "location": "Bandarban",
+    "price": 1000,
+    "tier": "budget",
+    "rating": 3.9,
+    "type": "Hotel"
+  },
+  {
+    "name": "Hill View Resort",
+    "location": "Bandarban",
+    "price": 2200,
+    "tier": "comfortable",
+    "rating": 4.2,
+    "type": "Resort"
+  },
+  {
+    "name": "Nilgiri Resort",
+    "location": "Bandarban",
+    "price": 5500,
+    "tier": "luxury",
+    "rating": 4.9,
+    "type": "Resort"
+  },
+    {
+     "name": "Rangamati Hotel",
+     "location": "Rangamati",
+     "price": 850,
+     "tier": "budget",
+     "rating": 3.8,
+     "type": "Hotel"
+      },
+      {
+     "name": "Hilltop Hotel Rangamati",
+     "location": "Rangamati",
+     "price": 1900,
+     "tier": "comfortable",
+     "rating": 4.1,
+     "type": "Hotel"
+      },
+      {
+     "name": "Rangamati Luxury Resort",
+     "location": "Rangamati",
+     "price": 4800,
+     "tier": "luxury",
+     "rating": 4.7,
+     "type": "Resort"
+      },
+  {
+    "name": "Lake View Guest House",
+    "location": "Rangamati",
+    "price": 900,
+    "tier": "budget",
+    "rating": 3.8,
+    "type": "Guest House"
+  },
+  {
+    "name": "Parjatan Holiday Complex",
+    "location": "Rangamati",
+    "price": 2000,
+    "tier": "comfortable",
+    "rating": 4.1,
+    "type": "Resort"
+  },
+  {
+    "name": "Rangamati Lake Resort",
+    "location": "Rangamati",
+    "price": 4200,
+    "tier": "luxury",
+    "rating": 4.6,
+    "type": "Resort"
+  },
+
+  {
+    "name": "Khulna Guest House",
+    "location": "Khulna",
+    "price": 800,
+    "tier": "budget",
+    "rating": 3.7,
+    "type": "Hotel"
+  },
+  {
+    "name": "City Inn Khulna",
+    "location": "Khulna",
+    "price": 2100,
+    "tier": "comfortable",
+    "rating": 4.2,
+    "type": "Hotel"
+  },
+  {
+    "name": "Sundarban Eco Resort",
+    "location": "Sundarbans",
+    "price": 5000,
+    "tier": "luxury",
+    "rating": 4.7,
+    "type": "Resort"
+  },
+
+  {
+    "name": "Blue Marine Hotel",
+    "location": "Saint Martin",
+    "price": 1000,
+    "tier": "budget",
+    "rating": 3.9,
+    "type": "Hotel"
+  },
+  {
+    "name": "Coral View Resort",
+    "location": "Saint Martin",
+    "price": 2500,
+    "tier": "comfortable",
+    "rating": 4.3,
+    "type": "Resort"
+  },
+  {
+    "name": "Saint Martin Premium Resort",
+    "location": "Saint Martin",
+    "price": 4800,
+    "tier": "luxury",
+    "rating": 4.8,
+    "type": "Resort"
+  }
+]

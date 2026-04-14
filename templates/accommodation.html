@@ -1,0 +1,120 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="app accommodation-page">
+
+    <!-- SIDEBAR -->
+    <div id="sidebar" class="sidebar">
+        <h2>🌍 TripMate</h2>
+        <p class="user">Signed in as: Guest</p>
+
+        <a href="/overview">🏠 Overview</a>
+        <a href="/attractions">📍 Top Attractions</a>
+        <a href="/itinerary">🗓 Itineraries</a>
+        <a href="/transport">🚆 Transport</a>
+        <a href="/accommodation" class="active">🏨 Accommodation</a>
+        <a href="/nearby">✨ Nearby Trips</a>
+
+        <a href="/login" class="logout">⏏ Logout</a>
+    </div>
+
+    <!-- MAIN -->
+    <div id="main" class="main">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+            <button onclick="toggleSidebar()">☰</button>
+            <h3>Accommodation</h3>
+        </div>
+
+        <!-- HERO -->
+        <div class="hero glass">
+            <h1>Find Your Perfect Stay</h1>
+            <p>Compare hotels by price, comfort, and location.</p>
+        </div>
+
+        <!-- LAYOUT -->
+        <div class="accommodation-layout">
+
+            <!-- LEFT: SEARCH -->
+            <div class="search-card glass">
+                <h2>Search Hotels</h2>
+
+                <form method="GET">
+
+                    <div class="form-group">
+                        <label>Destination</label>
+                        <input type="text" name="destination" placeholder="e.g. Cox's Bazar">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Tier</label>
+                        <select name="tier">
+                            <option value="">All</option>
+                            <option value="budget">Budget</option>
+                            <option value="comfortable">Comfortable</option>
+                            <option value="luxury">Luxury</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Min Price</label>
+                        <input type="number" name="min_price" placeholder="৳500">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Max Price</label>
+                        <input type="number" name="max_price" placeholder="৳5000">
+                    </div>
+
+                    <button class="btn blue full">Search Hotels</button>
+
+                </form>
+            </div>
+
+            <!-- RIGHT: RESULTS -->
+            <div class="results">
+
+                <h2>Available Hotels</h2>
+
+                {% if hotels %}
+                    <div class="hotel-grid">
+
+                        {% for hotel in hotels %}
+                        <div class="hotel-card glass">
+
+                            <div class="hotel-top">
+                                <h3>{{ hotel.name }}</h3>
+                                <span class="price">৳{{ hotel.price }}</span>
+                            </div>
+
+                            <p class="location">📍 {{ hotel.location }}</p>
+
+                            <div class="meta">
+                                <span class="tag">{{ hotel.tier }}</span>
+                                <span class="rating">⭐ {{ hotel.rating }}</span>
+                            </div>
+
+                            <p class="type">{{ hotel.type }}</p>
+
+                            <button class="btn green small">View Details</button>
+
+                        </div>
+                        {% endfor %}
+
+                    </div>
+                {% else %}
+                    <div class="empty glass">
+                        <p>No hotels found. Try adjusting filters.</p>
+                    </div>
+                {% endif %}
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

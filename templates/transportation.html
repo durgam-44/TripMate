@@ -1,0 +1,131 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <div id="sidebar" class="sidebar">
+        <h2>🌍 TripMate</h2>
+        <p class="user">Signed in as: Guest</p>
+
+        <a href="/overview">🏠 Overview</a>
+        <a href="/attractions">📍 Top Attractions</a>
+        <a href="/itinerary">🗓 Itineraries</a>
+        <a href="/transport" class="active">🚆 Transport</a>
+        <a href="/accommodation">🏨 Accommodation</a>
+        <a href="/nearby">✨ Nearby Trips</a>
+
+        <a href="/login" class="logout">⏏ Logout</a>
+    </div>
+
+    <!-- MAIN -->
+    <div id="main" class="main">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+            <button onclick="toggleSidebar()">☰</button>
+            <h3>Transportation Options</h3>
+        </div>
+
+        <!-- HERO -->
+        <div class="hero glass">
+            <h1>Find Best Travel Routes</h1>
+            <p>Compare transport options, time, cost and comfort.</p>
+        </div>
+
+        <!-- ROUTE SELECT -->
+        <div class="glass route-box">
+            <form method="GET">
+                <label>Select Route</label>
+                <select name="route" onchange="this.form.submit()">
+                    {% for r in routes %}
+                        <option value="{{ r }}" {% if r == selected_route %}selected{% endif %}>
+                            {{ r }}
+                        </option>
+                    {% endfor %}
+                </select>
+            </form>
+        </div>
+
+        <!-- TRANSPORT CARDS -->
+        <div class="transport-grid">
+
+            {% if transports %}
+                {% for item in transports %}
+
+                <div class="transport-card glass">
+
+                    <!-- HEADER -->
+                    <div class="card-header">
+                        <h2>{{ item.type }}</h2>
+
+                        {% if item.recommended %}
+                            <span class="badge">⭐ Recommended</span>
+                        {% endif %}
+                    </div>
+
+                    <!-- BODY -->
+                    <div class="card-body">
+
+                        <div class="info-row">
+                            <span>⏱ Time</span>
+                            <strong>{{ item.time }}</strong>
+                        </div>
+
+                        <div class="info-row">
+                            <span>💰 Fare</span>
+                            <strong>{{ item.fare }}</strong>
+                        </div>
+
+                        {% if item.ac_fare %}
+                        <div class="info-row">
+                            <span>❄ AC</span>
+                            <strong>{{ item.ac_fare }}</strong>
+                        </div>
+                        {% endif %}
+
+                        {% if item.non_ac_fare %}
+                        <div class="info-row">
+                            <span>🌡 Non-AC</span>
+                            <strong>{{ item.non_ac_fare }}</strong>
+                        </div>
+                        {% endif %}
+
+                        <!-- TAGS -->
+                        <div class="tags">
+                            {% for tag in item.best_for %}
+                                <span class="tag">{{ tag }}</span>
+                            {% endfor %}
+                        </div>
+
+                        <!-- OPERATORS -->
+                        <p class="small">
+                            <b>Operators:</b> {{ item.operators | join(', ') }}
+                        </p>
+
+                        <!-- TERMINALS -->
+                        <div class="terminal">
+                            <p>📍 {{ item.departure }}</p>
+                            <p>🏁 {{ item.arrival }}</p>
+                        </div>
+
+                        <!-- NOTES -->
+                        {% if item.notes %}
+                            <p class="note">⚠ {{ item.notes }}</p>
+                        {% endif %}
+
+                    </div>
+                </div>
+
+                {% endfor %}
+            {% else %}
+                <p class="no-data">No transport data available for this route.</p>
+            {% endif %}
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

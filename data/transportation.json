@@ -1,0 +1,226 @@
+{
+  "Dhaka → Sylhet": [
+    {
+      "type": "Bus",
+      "time": "6-7 hours",
+      "fare": "৳500–1500",
+      "ac_fare": "৳800–1500",
+      "non_ac_fare": "৳500–700",
+      "best_for": ["Budget", "Frequent Travel", "Overnight"],
+      "operators": ["Green Line", "Ena", "Hanif"],
+      "departure": "Gabtoli / Sayedabad",
+      "arrival": "Sylhet Bus Terminal",
+      "notes": "Very frequent departures",
+      "recommended": true
+    },
+    {
+      "type": "Train",
+      "time": "7-8 hours",
+      "fare": "৳300–1500",
+      "best_for": ["Scenic", "Budget"],
+      "operators": ["Parabat Express", "Upaban Express"],
+      "departure": "Kamalapur",
+      "arrival": "Sylhet Station",
+      "recommended": false
+    }
+  ],
+
+  "Dhaka → Cox's Bazar": [
+    {
+      "type": "Bus",
+      "time": "10-12 hours",
+      "fare": "৳900–2000",
+      "best_for": ["Comfort", "Night Travel"],
+      "operators": ["Shohagh", "Hanif", "Green Line"],
+      "departure": "Gabtoli",
+      "arrival": "Cox's Bazar Terminal",
+      "recommended": true
+    },
+    {
+      "type": "Flight",
+      "time": "1 hour",
+      "fare": "৳4000–8000",
+      "best_for": ["Fast Travel"],
+      "operators": ["Biman", "US-Bangla", "Novoair"],
+      "departure": "Dhaka Airport",
+      "arrival": "Cox's Bazar Airport",
+      "recommended": true
+    }
+  ],
+
+  "Dhaka → Chattogram": [
+    {
+      "type": "Bus",
+      "time": "6-7 hours",
+      "fare": "৳500–1200",
+      "best_for": ["Budget"],
+      "operators": ["Hanif", "Shohagh"],
+      "departure": "Sayedabad",
+      "arrival": "Chattogram Terminal",
+      "recommended": true
+    },
+    {
+      "type": "Train",
+      "time": "5-6 hours",
+      "fare": "৳300–1000",
+      "best_for": ["Comfort", "Scenic"],
+      "operators": ["Subarna Express", "Sonar Bangla"],
+      "departure": "Kamalapur",
+      "arrival": "Chattogram Station",
+      "recommended": true
+    }
+  ],
+
+  "Dhaka → Bandarban": [
+    {
+      "type": "Bus",
+      "time": "10-12 hours",
+      "fare": "৳900–1800",
+      "best_for": ["Adventure"],
+      "operators": ["S Alam", "Hanif"],
+      "departure": "Gabtoli",
+      "arrival": "Bandarban Bus Stand",
+      "recommended": true
+    }
+  ],
+
+  "Dhaka → Rangamati": [
+    {
+      "type": "Bus",
+      "time": "9-10 hours",
+      "fare": "৳800–1500",
+      "best_for": ["Nature Trips"],
+      "operators": ["Hanif", "Shyamoli"],
+      "departure": "Gabtoli",
+      "arrival": "Rangamati Terminal",
+      "recommended": true
+    }
+  ],
+
+  "Dhaka → Khulna": [
+    {
+      "type": "Train",
+      "time": "7-8 hours",
+      "fare": "৳400–1200",
+      "best_for": ["Comfort"],
+      "operators": ["Sundarban Express"],
+      "departure": "Kamalapur",
+      "arrival": "Khulna Station",
+      "recommended": true
+    },
+    {
+      "type": "Bus",
+      "time": "8-9 hours",
+      "fare": "৳600–1400",
+      "best_for": ["Budget"],
+      "operators": ["Ena", "Hanif"],
+      "departure": "Gabtoli",
+      "arrival": "Khulna Bus Stand",
+      "recommended": false
+    }
+  ],
+
+  "Khulna → Sundarbans": [
+    {
+      "type": "Launch + Boat",
+      "time": "6-10 hours",
+      "fare": "৳1500–5000",
+      "best_for": ["Adventure", "Wildlife"],
+      "operators": ["Tour Packages"],
+      "departure": "Mongla / Khulna",
+      "arrival": "Sundarbans",
+      "recommended": true
+    }
+  ],
+
+  "Sylhet → Jaflong": [
+    {
+      "type": "Car / CNG",
+      "time": "1.5 hours",
+      "fare": "৳800–1500",
+      "best_for": ["Short Trip"],
+      "operators": ["Local Transport"],
+      "departure": "Sylhet City",
+      "arrival": "Jaflong",
+      "recommended": true
+    }
+  ],
+
+  "Sylhet → Bholaganj": [
+    {
+      "type": "Car / CNG",
+      "time": "1.5–2 hours",
+      "fare": "৳800–1200",
+      "best_for": ["Nature"],
+      "operators": ["Local"],
+      "departure": "Sylhet",
+      "arrival": "Bholaganj",
+      "recommended": true
+    }
+  ],
+
+  "Sunamganj → Tanguar Haor": [
+    {
+      "type": "Boat",
+      "time": "2-3 hours",
+      "fare": "৳1500–3000",
+      "best_for": ["Nature", "Photography"],
+      "operators": ["Local Boat"],
+      "departure": "Sunamganj",
+      "arrival": "Tanguar Haor",
+      "recommended": true
+    }
+  ],
+
+  "Cox's Bazar → Teknaf": [
+    {
+      "type": "Bus",
+      "time": "2-3 hours",
+      "fare": "৳200–400",
+      "best_for": ["Budget"],
+      "operators": ["Local"],
+      "departure": "Cox's Bazar",
+      "arrival": "Teknaf",
+      "recommended": true
+    }
+  ],
+
+  "Teknaf → Saint Martin’s Island": [
+    {
+      "type": "Ship",
+      "time": "2.5 hours",
+      "fare": "৳1000–2500",
+      "best_for": ["Tourists"],
+      "operators": ["Sea Cruise"],
+      "departure": "Teknaf",
+      "arrival": "Saint Martin",
+      "recommended": true
+    }
+  ],
+
+  "Chattogram → Rangamati": [
+    {
+      "type": "Bus",
+      "time": "3-4 hours",
+      "fare": "৳300–600",
+      "best_for": ["Budget"],
+      "operators": ["Local"],
+      "departure": "Chattogram",
+      "arrival": "Rangamati",
+      "recommended": true
+    }
+  ],
+
+  "Chattogram → Bandarban": [
+    {
+      "type": "Bus",
+      "time": "3 hours",
+      "fare": "৳300–500",
+      "best_for": ["Quick Travel"],
+      "operators": ["Local"],
+      "departure": "Chattogram",
+      "arrival": "Bandarban",
+      "recommended": true
+    }
+  ]
+}

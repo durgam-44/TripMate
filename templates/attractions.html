@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <div id="sidebar" class="sidebar">
+        <h2>🌍 TripMate</h2>
+        <p class="user">Signed in as: Guest</p>
+
+        <a href="/overview">🏠 Overview</a>
+        <a href="/attractions" class="active">📍 Top Attractions</a>
+        <a href="/itinerary">🗓 Itineraries</a>
+        <a href="/transport">🚆 Transport</a>
+        <a href="/accommodation">🏨 Accommodation</a>
+        <a href="/nearby">✨ Nearby Trips</a>
+
+        <a href="/login" class="logout">⏏ Logout</a>
+    </div>
+
+    <!-- MAIN -->
+    <div id="main" class="main">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+            <button onclick="toggleSidebar()">☰</button>
+            <h3>Top Attractions</h3>
+        </div>
+
+        <!-- HEADER -->
+        <div class="hero glass">
+            <h1>Explore Bangladesh</h1>
+            <p>Discover the most beautiful destinations across the country.</p>
+        </div>
+
+        <!-- GRID -->
+        <div class="attraction-grid">
+
+            {% for place in attractions %}
+            <a href="/attractions/{{ place.slug }}" class="attraction-card glass">
+
+                <div class="image">
+                    <img src="{{ url_for('static', filename=place.image) }}" alt="">
+                </div>
+
+                <div class="content">
+                    <h3>{{ place.name }}</h3>
+                    <p>{{ place.summary }}</p>
+
+                    <div class="meta">
+                        <span>📍 {{ place.location }}</span>
+                        <span>⭐ {{ place.rating }}</span>
+                    </div>
+                </div>
+
+            </a>
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
